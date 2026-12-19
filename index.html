@@ -13,7 +13,18 @@
   <p><strong>Author:</strong> Song Zhou (<a href="https://orcid.org">ORCID: 0000-0002-4539-2197</a>)</p>
   <p><strong>DOI (Zenodo):</strong> <a href="https://doi.org">10.5281/zenodo.25300401</a></p>
   <h2>Abstract</h2>
-  <p>[Collez ici votre résumé en anglais]</p>
-  <p><a href="halting_theorem_imprecise_definition.pdf">Download Full Text (PDF)</a></p>
+  <p>It is shown that the standard definition of the halting problem—“is there a procedure halt(x, y) such that for any procedure p(x) and data d, 
+    halt(p, d) predicts whether p(d) halts or not”—is imprecise because it fails to specify for which call of p(d) a given halt(p, d) call must solve 
+    the halting problem. This omission restricts halt(p, d) to returning the same result regardless of where it is called. Standard proofs of the halting 
+    theorem rely on a self-referential program c(c) that contains a call to halt(c, c) and performs the inverse of its prediction. Consequently, such proofs 
+    do not establish the theorem in full generality; they only show that the halting problem is unsolvable by a context-independent halt(x, y) 
+    constrained by the imprecise definition.</p>
+
+  <p>A more precise, call-site-dependent definition is proposed: is there a procedure halt(x, y) such that for any procedure p(x) and data d, halt(p, d) predicts 
+    whether p(d) would halt or not if p(d) were called at the exact position where halt(p, d) is invoked? It is shown that a halt(x, y) satisfying this refined 
+    definition resolves the halting problem for the self-referential program c(c). An explicit construction of halt(x, y) under this new definition is presented and 
+    shown to decide halting for several classes of programs, including c(c). Finally, Turing's original proof is analyzed to show its reliance on a similarly 
+    imprecise formulation, demonstrating how this definitional ambiguity leads to an invalid proof of unsolvability.</p>
+  <p><a href="On_the_halting_theorem,_imprecise_definition_leads_to_wrong_proof.pdf">Download Full Text (PDF)</a></p>
 </body>
 </html>
